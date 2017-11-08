@@ -1,4 +1,4 @@
-Addin a Plugin to Summernote is as easy as adding Summernote to the page you want Summernote to appear in.
+Adding a Plugin to Summernote is as easy as adding Summernote to the page you want Summernote to appear in.
 
 #### Adding a Plugin Script
 Adding a Plugin Script is exactly the same as adding Summernote to your page.
