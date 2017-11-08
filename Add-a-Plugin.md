@@ -45,7 +45,6 @@ Adding interaction to a Popover
     <script>
     $(document).ready(function() {
       $('#summernote').summernote({
-        height:500,
         popover: {
           image: [
  // This is a Custom Button in a new Toolbar Area
