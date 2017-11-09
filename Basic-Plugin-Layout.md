@@ -1,8 +1,10 @@
-This is a basic Plugin Layout, we'll document each section shortly.
+This document is currently being worked on.
+
+For those ununitiated with script styling, we'd like to point up that comments (`// This is a comment`) inline in the code area's describe what is happening, or what options you can change in the code area's below the comment. While this may not always be the style of others, we just wanted to make sure while your reading through the examples below that there isn't any confusion on which parts the comments may be describing.
 
 ````javascript
 (function(factory) {
-  if (typeof define==='function'&&define.amd) {
+  if (typeof define==='function' && define.amd) {
     define(['jquery'],factory);
   } else if(typeof module === 'object'&&module.exports) {
     module.exports = factory(require('jquery'));
