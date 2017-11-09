@@ -10,6 +10,11 @@ This is a basic Plugin Layout, we'll document each section shortly.
     factory(window.jQuery);
   }
 }(function($) {
+````
+
+#### Language
+We need to extend the Language `lang` references within the Summernote script to add our own language references.
+````javascript
   $.extend(true,$.summernote.lang,{
     'en-US':{ /* US English(Default Language) */
       examplePlugin: {
@@ -18,12 +23,20 @@ This is a basic Plugin Layout, we'll document each section shortly.
       }
     }
   });
+````
+
+#### Options
+This section allows us to add options for our plugin to modify behaviour on a user based configuration.
+````javascript
   $.extend($.summernote.options, {
     examplePlugin: {
       icon: '<i class="note-icon-pencil"/>',
       tooltip: 'Example Plugin Tooltip'
     }
   });
+````
+
+````javascript
   $.extend($.summernote.plugins, {
     'examplePlugin':function(context) {
       var self = this;
@@ -105,5 +118,4 @@ This is a basic Plugin Layout, we'll document each section shortly.
     }
   });
 }));
-
 ````
