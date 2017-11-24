@@ -1,6 +1,6 @@
 This document is currently being worked on.
 
-For those ununitiated with script styling, we'd like to point up that comments (`// This is a comment`) inline in the code area's describe what is happening, or what options you can change in the code area's below the comment. While this may not always be the style of others, we just wanted to make sure while your reading through the examples below that there isn't any confusion on which parts the comments may be describing.
+For those uninitiated with script styling, we'd like to point out that comments (`// This is a comment`) inline in the code area's describe what is happening, or what options you can change in the code areas below the comment. While this may not always be the style of others, we just wanted to make sure while your reading through the examples below that there isn't any confusion on which parts the comments may be describing.
 
 ````javascript
 (function(factory) {
@@ -16,6 +16,7 @@ For those ununitiated with script styling, we'd like to point up that comments (
 
 #### Language
 We need to extend the Language `lang` references within the Summernote script to add our own language references.
+To access the language translations variables in your plugin script you can simply use `lang.examplePlugin.exampleText`.
 ````javascript
   $.extend(true,$.summernote.lang,{
     'en-US':{ /* US English(Default Language) */
