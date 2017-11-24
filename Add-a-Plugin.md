@@ -21,7 +21,7 @@ We typically load the Plugin Script after loading the Summernote Script.
 ````
 Other things that may need to be loaded along with the plugin file, maybe language files, which should follow the plugin reference.
 
-#### Add the Plugins Button/s or Dropdowns to Interact with Plugin.
+#### Add the Plugins Button/s or Dropdowns to Interact with the Plugin.
 Adding the Interactive component to Summernote is as easy as calling the options available in Summernote when we initialize the Summernote Editor.
 
 Adding interaction to the Toolbar
