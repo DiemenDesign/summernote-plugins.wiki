@@ -11,22 +11,30 @@ Most commonly, most scripts are added in the head area of the typical HTML page.
 ````html
 <html>
   <head>
-    <script type="text/javascript" src="jquery.js"></script>
-    <link rel="stylesheet" href="bootstrap3.css" />
-    <script type="text/javascript" src="bootstrap3.js"></script>
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script> 
+    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.5/css/bootstrap.min.css" />
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.5/js/bootstrap.min.js"></script>
     <link href="summernote.css" rel="stylesheet">
     <script src="summernote.js"></script>
     <script src="[folder where script is located]/[plugin script].js"></script>
   </head>
   <body>
 ````
+
+Other things that may need to be loaded along with the plugin file, maybe language files, which should follow the plugin reference.
+
+For those new to using Javascript, loading Plugins after the main Summernote script, then loading language files if needed are done in this manner as some scripts are designed to execute upon loading and need to be done in order so they have access to functions they may need which would be available in the preceding script. This is more commonly the reason some scripts don't function correctly until they are put into order that allows them to function correctly.
+
 There are some choices as to how we use Summernote within our page, first up is in a `<div>`:
+
 ````html
     <div id="summernote">
 // You can Dynamically load your editable content here
     </div>
 ````
+
 Or you can use a `<form>` with a `<textarea>`:
+
 ````html
     <form method="post" action="backend-script-to-process-your-editor-contents">
       <textarea id="summernote" name="content-data">
@@ -38,9 +46,6 @@ Or you can use a `<form>` with a `<textarea>`:
 // button and icon to the Summernote toolbar.
     </form>
 ````
-Other things that may need to be loaded along with the plugin file, maybe language files, which should follow the plugin reference.
-
-For those new to using Javascript, loading Plugins after the main Summernote script, then loading language files if needed are done in this manner as some scripts are designed to execute upon loading and need to be done in order so they have access to functions they may need which would be available in the preceding script. This is more commonly the reason some scripts don't function correctly until they are put into order that allows them to function correctly.
 
 #### Adding the Plugins Button/s or Dropdowns to Interact with the Plugin.
 Adding the Interactive component to Summernote is as easy as calling the options available in Summernote when we initialize the Summernote Editor.
