@@ -4,9 +4,10 @@ Adding a Plugin to Summernote is as easy as adding Summernote to the page you wa
 Adding a Plugin Script is exactly the same as adding Summernote to your page.
 Most scripts don't require you to add a CSS file, although some plugins depending on the author and functionality of the script may require you to also add the necessary styles, either inline in the page, or by adding a link to the CSS file to add it's required styles.
 
+We typically load the Plugin Script after loading the Summernote Script.
+
 Most commonly, most scripts are added in the head area of the typical HTML page. Lately though (maybe the last 1 or 2 years), a lot of developers add the script loading reference towards the bottom of the page. The reason is simple, "Page Loading", as loading javascript files blocks page loading, and as long as the content loads at a decent speed, most site visitors wouldn't notice the slight interruption to script loading. However, for our examples, we'll be loading the scripts into the page within the header.
 
-We typically load the Plugin Script after loading the Summernote Script.
 ````html
 <html>
   <head>
