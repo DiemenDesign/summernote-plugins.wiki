@@ -53,35 +53,35 @@ Adding the Interactive component to Summernote is as easy as calling the options
 Adding interaction to the Toolbar
 ````html
     <script>
-    $(document).ready(function() {
-      $('#summernote').summernote({
-        toolbar:[
+      $(document).ready(function() {
+        $('#summernote').summernote({
+          toolbar:[
  // This is a Custom Button in a new Toolbar Area
-                ['custom', ['examplePlugin']],
+            ['custom', ['examplePlugin']],
  // You can also add Interaction to an existing Toolbar Area
-                ['style', ['style' ,'examplePlugin']]
-            ]
+            ['style', ['style' ,'examplePlugin']]
+          ]
+        });
       });
-    });
     </script>
 ````
 
 Adding interaction to a Popover
 ````html
     <script>
-    $(document).ready(function() {
-      $('#summernote').summernote({
-        popover: {
-          image: [
+      $(document).ready(function() {
+        $('#summernote').summernote({
+          popover: {
+            image: [
  // This is a Custom Button in a new Toolbar Area
               ['custom', ['examplePlugin']],
               ['imagesize', ['imageSize100', 'imageSize50', 'imageSize25']],
               ['float', ['floatLeft', 'floatRight', 'floatNone']],
               ['remove', ['removeMedia']]
-          ]
-        }
+            ]
+          }
+        });
       });
-    });
     </script>
   </body>
 </html>
