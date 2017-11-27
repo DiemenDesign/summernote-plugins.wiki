@@ -21,13 +21,13 @@ Most commonly, most scripts are added in the head area of the typical HTML page.
   <body>
 ````
 There are some choices as to how we use Summernote within our page, first up is in a `<div>`:
-````javascript
+````html
     <div id="summernote">
 // You can Dynamically load your editable content here
     </div>
 ````
 Or you can use a `<form>` with a `<textarea>`:
-````javascript
+````html
     <form method="post" action="backend-script-to-process-your-editor-contents">
       <textarea id="summernote" name="content-data">
 // You can Dynamically load your editable content here.
@@ -46,7 +46,7 @@ For those new to using Javascript, loading Plugins after the main Summernote scr
 Adding the Interactive component to Summernote is as easy as calling the options available in Summernote when we initialize the Summernote Editor.
 
 Adding interaction to the Toolbar
-````javascript
+````html
     <script>
     $(document).ready(function() {
       $('#summernote').summernote({
@@ -62,7 +62,7 @@ Adding interaction to the Toolbar
 ````
 
 Adding interaction to a Popover
-````javascript
+````html
     <script>
     $(document).ready(function() {
       $('#summernote').summernote({
