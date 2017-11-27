@@ -18,13 +18,31 @@ Most commonly, most scripts are added in the head area of the typical HTML page.
     <script src="summernote.js"></script>
     <script src="[folder where script is located]/[plugin script].js"></script>
   </head>
-  ...
+  <body>
+````
+There are some choices as to how we use Summernote within our page, first up is in a `<div>`:
+````javascript
+    <div id="summernote">
+// You can Dynamically load your editable content here
+    </div>
+````
+Or you can use a `<form>` with a `<textarea>`:
+````javascript
+    <form method="post" action="backend-script-to-process-your-editor-contents">
+      <textarea id="summernote" name="content-data">
+// You can Dynamically load your editable content here.
+      </textarea>
+// You can also add any other fields you might need to post as variable data for processing.
+// You can also add a button to submit the form to send the data to the server
+// Or if using a form you can use the summernote-save-button plugin which adds a save
+// button and icon to the Summernote toolbar.
+    </form>
 ````
 Other things that may need to be loaded along with the plugin file, maybe language files, which should follow the plugin reference.
 
 For those new to using Javascript, loading Plugins after the main Summernote script, then loading language files if needed are done in this manner as some scripts are designed to execute upon loading and need to be done in order so they have access to functions they may need which would be available in the preceding script. This is more commonly the reason some scripts don't function correctly until they are put into order that allows them to function correctly.
 
-#### Add the Plugins Button/s or Dropdowns to Interact with the Plugin.
+#### Adding the Plugins Button/s or Dropdowns to Interact with the Plugin.
 Adding the Interactive component to Summernote is as easy as calling the options available in Summernote when we initialize the Summernote Editor.
 
 Adding interaction to the Toolbar
@@ -60,4 +78,6 @@ Adding interaction to a Popover
       });
     });
     </script>
+  </body>
+</html>
 ````
