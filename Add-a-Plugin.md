@@ -21,6 +21,8 @@ We typically load the Plugin Script after loading the Summernote Script.
 ````
 Other things that may need to be loaded along with the plugin file, maybe language files, which should follow the plugin reference.
 
+For those new to using Javascript, loading Plugins after the main Summernote script, then loading language files if needed are done in this manner as some scripts are designed to execute upon loading and need to be done in order so they have access to functions they may need which would be available in the preceding script. This is more commonly the reason some scripts don't function correctly until they are put into order that allows them to function correctly.
+
 #### Add the Plugins Button/s or Dropdowns to Interact with the Plugin.
 Adding the Interactive component to Summernote is as easy as calling the options available in Summernote when we initialize the Summernote Editor.
 
